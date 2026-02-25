@@ -1,1 +1,0 @@
-worker: python ikta_bot.py
